@@ -2,7 +2,7 @@
 
 ## Eligibility & Limits
 - Any player acquired via the **rookie draft, auction draft, waivers/FAAB, or trade** is eligible to be kept for the following season.
-- Each team keeps **5 players** every season. (Same for everyone — final standings no longer change how many you keep.)
+- Each team keeps **4 players** every season. (Same for everyone — final standings no longer change how many you keep.)
 - A player may be kept for a **maximum of 3 seasons**. After his third *kept* season he returns to the auction pool and cannot be kept again unless re-acquired as a brand-new player.
 - Keepers must be finalized by **8:00 PM PST, 3 days before draft day**.
 
@@ -26,7 +26,7 @@
 - **Order:** reverse of final regular-season standings (worst team picks 1.01). *(A lottery for the top picks is optional if tanking becomes a concern.)*
 - **Eligibility:** the incoming NFL rookie class only (first-year players). Everyone else is acquired through the auction.
 - **Cost:** each rookie joins at a flat **$5 starting salary that does not count against the auction budget** the year he is drafted. It is purely the basis his future keeper salary grows from.
-- Rookies are keeper-eligible exactly like any other player: they count toward the 5-keeper limit and are governed by the same 3-season cap.
+- Rookies are keeper-eligible exactly like any other player: they count toward the 4-keeper limit and are governed by the same 3-season cap.
 - **Pick trading (optional):** rookie picks, including future-year picks, may be traded.
 
 ## Contract Length — the 3-Year Cap
@@ -73,7 +73,7 @@ A rookie drafted at the flat **$5** salary in 2025 (the $5 does not touch the 20
 - *(From Year 1 onward his salary is deducted from the auction budget like any other keeper. An $8-max contract on a productive player is the payoff for a good rookie pick.)*
 
 ## Tuning Notes (for the commissioner)
-- **Keepers per team** is currently **5**. With a 3-round rookie draft adding fresh talent every year, **4** is worth considering — it leans harder into roster turnover and makes each keeper slot more valuable.
+- **Keepers per team** is currently **4**, which pairs with the 3-round rookie draft to keep the auction pool deep and each keeper slot valuable. **5** loosens turnover and thins the auction; **3** leans harder into churn if the top of the league ever feels stale.
 - **Rookie rounds:** currently **3**. More rounds pour in more cheap, cost-controlled talent and pull value away from the auction; fewer keep the auction central.
 - **Escalation %:** 20% is a moderate default. Lower it (~15%) to let owners hold players cheaper for longer; raise it (~25%) to force quicker churn at the top.
 - **Minimum $1 increase** exists so cheap players (e.g. a $1–$3 keeper, or a rookie) still rise each year instead of stalling after rounding.
